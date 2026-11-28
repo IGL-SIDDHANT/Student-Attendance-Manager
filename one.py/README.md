@@ -86,3 +86,8 @@ Note: The test cases use the same saved records in order. If you want to repeat 
 - Conditional statements
 - File handling
 - Input validation
+
+## MENTOR DETAILS
+- Name: Mr. Satyaprakash Sethy
+- GitHub: @SATYAPRAKASHSETHY
+- Role: Python Mentor/ Technical Guide
